@@ -1,7 +1,12 @@
 <!-- Header -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:06b6d4&height=220&section=header&text=Tushar%20Kiran&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Data%20%26%20AI%20Engineering%20Intern%20%40%20Allianz%20Services&descAlignY=58&descSize=18" width="100%" alt="Tushar Kiran — Data & AI Engineering Intern at Allianz Services" />
+<h1 align="center">Tushar Kiran</h1>
+
+<p align="center">
+  <strong>Data &amp; AI Engineering Intern @ Allianz Services</strong><br/>
+  M.Sc. Artificial Intelligence @ BTU Cottbus-Senftenberg · Munich, Germany
+</p>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=06B6D4&center=true&vCenter=true&width=720&lines=Building+Agentic+AI+systems;Graph+AI+%C2%B7+RAG+%C2%B7+Multi-Agent+Systems;M.Sc.+Artificial+Intelligence+%40+BTU+Cottbus;Python+%C2%B7+FastAPI+%C2%B7+LangGraph" alt="Building Agentic AI systems — Graph AI, RAG, Multi-Agent Systems" />
@@ -97,17 +102,6 @@ I build intelligent systems with **Generative AI, LLMs, RAG, and Agentic AI** �
 | AI/ML Engineer Intern | Analog Devices, Munich | May 2026 – Oct 2026 |
 | Student Assistant | Technische Universität Berlin | Mar 2026 – Apr 2026 |
 | Associate Software Engineer II | Carelon Global Solutions, Bengaluru | Aug 2022 – May 2023 |
-
----
-
-## 📊 GitHub Activity
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=kirantushar10&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Tushar Kiran's GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kirantushar10&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-
-</div>
 
 ---
 
