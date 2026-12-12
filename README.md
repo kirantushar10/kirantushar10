@@ -1,136 +1,111 @@
+<!-- Header -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=220&section=header&text=Tushar%20Kiran&fontSize=65&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=AI%20Engineer%20%7C%20Software%20Developer%20%7C%20Open%20Source%20Enthusiast&descAlignY=58&descSize=18&descColor=cce4ff" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:06b6d4&height=220&section=header&text=Tushar%20Kiran&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Data%20%26%20AI%20Engineering%20Intern%20%40%20Allianz%20Services&descAlignY=58&descSize=18" width="100%" alt="Tushar Kiran — Data & AI Engineering Intern at Allianz Services" />
+
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=06B6D4&center=true&vCenter=true&width=720&lines=Building+Agentic+AI+systems;Graph+AI+%C2%B7+RAG+%C2%B7+Multi-Agent+Systems;M.Sc.+Artificial+Intelligence+%40+BTU+Cottbus;Python+%C2%B7+FastAPI+%C2%B7+LangGraph" alt="Building Agentic AI systems — Graph AI, RAG, Multi-Agent Systems" />
+</a>
+
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230A66C2.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kirantushar10/)
-[![GitHub](https://img.shields.io/badge/GitHub-%23181717.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kirantushar10)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836.svg?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kirantushar10@gmail.com)
-[![Profile Views](https://komarev.com/ghpvc/?username=kirantushar10&style=for-the-badge&label=PROFILE+VIEWS&color=1a6fdb)](https://github.com/kirantushar10)
+<a href="https://www.linkedin.com/in/kirantushar10/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="https://kirantushar10.github.io">
+  <img src="https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+</a>
+<a href="mailto:tusharkiran101@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
+
+<p>
+  <img src="https://komarev.com/ghpvc/?username=kirantushar10&label=Profile%20views&color=1d4ed8&style=flat-square" alt="Profile views" />
+</p>
 
 </div>
 
 ---
 
-## 🧑‍💻 About Me
+## 👋 About Me
 
-| | |
-|---|---|
-| 🎓 **Degree** | M.Sc. Artificial Intelligence @ Brandenburg University of Technology |
-| 🧠 **Focus** | LLMs · RAG · AI Agents · Machine Learning · MLOps |
-| 🔭 **Building** | Conversational AI systems · ML pipelines · Agent-based solutions |
-| 📊 **Strengths** | Experimentation · Evaluation · Production-ready implementations |
-| 💻 **Languages** | Python · C++ |
+I'm a **Data & AI Engineering Intern at Allianz Services** in Munich and an **M.Sc. Artificial Intelligence** student at **BTU Cottbus-Senftenberg**.
+
+I build intelligent systems with **Generative AI, LLMs, RAG, and Agentic AI** — with a focus on turning prototypes into production-ready tools.
+
+- 🔭 **Currently:** Data & AI Engineering Intern @ Allianz Services
+- 🧠 **Previously:** AI/ML Engineer Intern @ Analog Devices — LLM-powered tools for hardware requirements management & verification, knowledge graphs, and multi-agent compliance auditing
+- 🎓 **Studying:** M.Sc. Artificial Intelligence @ BTU Cottbus-Senftenberg
+- ⚡ **Focus:** Agentic AI · Multi-Agent Systems · Graph AI · RAG · MLOps
+- 🛠️ **Core stack:** Python · FastAPI · LangChain · LangGraph · Docker · PostgreSQL
+- 📍 **Based in:** Munich, Germany
+- 📫 **Reach me:** [LinkedIn](https://www.linkedin.com/in/kirantushar10/) · [Portfolio](https://kirantushar10.github.io) · tusharkiran101@gmail.com
+
+---
+
+## 🚀 Featured Projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| **[Conversational RAG Assistant](https://github.com/kirantushar10/Conversational-RAG-Assistant)** | Conversational assistant that answers questions over documents using retrieval-augmented generation | Python · LLMs · RAG · Vector DB |
+| **[Search Engine with Tools and Agents](https://github.com/kirantushar10/Search-Engine-with-Tools-and-Agents)** | Agent-based search that plans, calls tools, and synthesizes answers | Python · LangChain · AI Agents |
+| **[End-to-End ML Pipeline](https://github.com/kirantushar10/End-to-End-Machine-Learning-Pipeline)** | Production-ready ML system with training, evaluation, and deployment workflows | Python · MLOps · Docker |
+| **[Apache Airflow ETL with Postgres & API](https://github.com/kirantushar10/Apache-Airflow-ETL-With-Postgres-and-API)** | Scheduled ETL pipelines moving API data into PostgreSQL | Airflow · PostgreSQL · Python |
+| **[ML Pipeline with DVC, MLflow & DagsHub](https://github.com/kirantushar10/Machine-Learning-Pipeline-with-DVC-MLflow-and-DagsHub)** | Reproducible ML experiments with data/model versioning and tracking | DVC · MLflow · DagsHub |
+| **[CI/CD for Dockerized Flask App](https://github.com/kirantushar10/CI-CD-Pipeline-for-Dockerized-Flask-Application)** | Automated build, test, and deployment pipeline for a containerized app | Flask · Docker · GitHub Actions |
+
+> 💡 More projects, experience, and demos on my **[portfolio](https://kirantushar10.github.io)**.
 
 ---
 
 ## 🧰 Tech Stack
 
-<details open>
-<summary><b>🤖 AI / ML / GenAI</b></summary>
-<br/>
+**AI / GenAI**
 
-![GenAI](https://img.shields.io/badge/Generative%20AI-FF6F00?style=flat-square&logo=openai&logoColor=white)
-![LLMs](https://img.shields.io/badge/LLMs-1565C0?style=flat-square&logo=openai&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG-6A1B9A?style=flat-square)
-![AI Agents](https://img.shields.io/badge/AI%20Agents-2E7D32?style=flat-square)
-![NLP](https://img.shields.io/badge/NLP-00897B?style=flat-square)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 
-</details>
+**Backend & Data**
 
-<details open>
-<summary><b>🔗 LLM Frameworks & APIs</b></summary>
-<br/>
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6B35?style=for-the-badge)
+![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge)
 
-![LangChain](https://img.shields.io/badge/LangChain-0B3D91?style=flat-square&logo=chainlink&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD54F?style=flat-square&logo=huggingface&logoColor=black)
-![Groq](https://img.shields.io/badge/Groq%20API-000000?style=flat-square)
-![LangSmith](https://img.shields.io/badge/LangSmith-1E88E5?style=flat-square)
+**MLOps & DevOps**
 
-</details>
-
-<details open>
-<summary><b>💻 Languages</b></summary>
-<br/>
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![COBOL](https://img.shields.io/badge/COBOL-005CA5?style=flat-square&logo=ibm&logoColor=white)
-
-</details>
-
-<details open>
-<summary><b>⚙️ MLOps / DevOps</b></summary>
-<br/>
-
-![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square)
-![DVC](https://img.shields.io/badge/DVC-945DD6?style=flat-square)
-![DagsHub](https://img.shields.io/badge/DagsHub-00AEEF?style=flat-square)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
-
-</details>
-
-<details open>
-<summary><b>🗄️ Databases & Vector Stores</b></summary>
-<br/>
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-5E35B1?style=flat-square)
-![IBM Db2](https://img.shields.io/badge/IBM%20Db2-003366?style=flat-square&logo=ibm&logoColor=white)
-
-</details>
-
-<details open>
-<summary><b>🖥️ Tools & Platforms</b></summary>
-<br/>
-
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=black)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![IBM z/OS](https://img.shields.io/badge/IBM%20z%2FOS-003366?style=flat-square&logo=ibm&logoColor=white)
-
-</details>
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
+![DVC](https://img.shields.io/badge/DVC-13ADC7?style=for-the-badge&logo=dvc&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 ---
 
-## 📊 GitHub Stats
+## 💼 Experience Snapshot
 
-<div align="center">
-
-<img width="49%" src="https://streak-stats.demolab.com?user=kirantushar10&theme=tokyonight&hide_border=true&ring=1A6FDB&fire=1A6FDB&currStreakLabel=1A6FDB" alt="GitHub Streak"/>
-
-</div>
+| Role | Where | When |
+|---|---|---|
+| Data & AI Engineering Intern | Allianz Services, Munich | Dec 2026 – Present |
+| AI/ML Engineer Intern | Analog Devices, Munich | May 2026 – Oct 2026 |
+| Student Assistant | Technische Universität Berlin | Mar 2026 – Apr 2026 |
+| Associate Software Engineer II | Carelon Global Solutions, Bengaluru | Aug 2022 – May 2023 |
 
 ---
 
-## 🐍 Contribution Snake
+## 📊 GitHub Activity
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kirantushar10/kirantushar10/refs/heads/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kirantushar10/kirantushar10/refs/heads/output/github-contribution-grid-snake.svg"/>
-  <img alt="Snake animation" src="https://raw.githubusercontent.com/kirantushar10/kirantushar10/refs/heads/output/github-contribution-grid-snake.svg"/>
-</picture>
+<img src="https://github-readme-stats.vercel.app/api?username=kirantushar10&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Tushar Kiran's GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kirantushar10&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 
 </div>
 
@@ -138,6 +113,17 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=120&section=footer&animation=fadeIn" width="100%"/>
+### 🤝 Let's Connect
+
+I'm always interested in **Agentic AI, Graph AI, and production LLM systems** — and in opportunities to build them.
+
+<a href="https://www.linkedin.com/in/kirantushar10/">
+  <img src="https://img.shields.io/badge/LinkedIn-Tushar%20Kiran-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="https://kirantushar10.github.io">
+  <img src="https://img.shields.io/badge/Portfolio-kirantushar10.github.io-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+</a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:1d4ed8,100:0f172a&height=110&section=footer" width="100%" alt="" />
 
 </div>
